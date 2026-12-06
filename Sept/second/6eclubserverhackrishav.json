@@ -1,0 +1,16 @@
+{
+  "matching_urls": ["https://6eclubq7a.com/games/wingo"],
+  "deposit_url": "https://6eclubq7a.com/wallet/recharge",
+  "login_url": "https://6eclubq7a.com/login?type=0",
+  "register_url": "https://6eclubq7a.com/register?inviteCode=P8BWZQN&from=web",
+  "telegram_url": "https://t.me/+W9RhD7mdeT8yNDA9",
+  "home_url": "https://6eclubq7a.com/",
+  "minimum_deposit": 300,
+  "allowed_numbers": ["6009148195","916009148195","916009148196","6009148196"],
+  "audio_deposit": "https://raw.githubusercontent.com/Apk-download-git/Git/refs/heads/main/AA/Audio/deposit.mp3",
+  "audio_login": "https://raw.githubusercontent.com/Apk-download-git/Git/refs/heads/main/AA/Audio/login.mp3",
+  "audio_register": "https://raw.githubusercontent.com/Apk-download-git/Git/refs/heads/main/AA/Audio/register.mp3",
+  "audio_number": "https://raw.githubusercontent.com/Apk-download-git/Git/refs/heads/main/AA/Audio/deposit.mp3",
+  "audio_splash": "https://raw.githubusercontent.com/Apk-download-git/Git/refs/heads/main/AA/Audio/splash.mp3",
+  "audio_home": "https://raw.githubusercontent.com/Apk-download-git/Git/refs/heads/main/AA/Audio/home.mp3"
+}
