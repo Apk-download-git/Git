@@ -1,0 +1,14 @@
+{
+  "matching_urls": ["https://maanwin26.com/WinGo/WinGo_30S"],
+  "home_url": "https://maanwin26.com/",
+  "register_url": "https://maanwin26.com/register?inviteCode=5YJJN4N&from=web",
+  "login_url": "https://maanwin26.com/login",
+  "deposit_url": "https://maanwin26.com/wallet/recharge",
+  "telegram_url": "...",
+  "minimum_deposit": 300,
+  "audio_deposit": "",
+  "audio_login": "",
+  "audio_register": "",
+  "audio_number": "",
+  "allowed_numbers": [""]
+}
